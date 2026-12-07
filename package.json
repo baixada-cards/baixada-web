@@ -51,8 +51,11 @@
       "fast-glob": "$fast-glob"
     },
     "source-map-js": "1.2.2",
-    "minimatch": "11.0.1",
-    "@isaacs/nonrecursive-glob-match": "1.0.1"
+    "minimatch": "11.0.10",
+    "@isaacs/nonrecursive-glob-match": "1.0.1",
+    "cross-spawn": "7.1.2",
+    "terser": "5.51.3",
+    "ws": "8.23.0"
   },
   "type": "module",
   "packageManager": "npm@11.19.1"
