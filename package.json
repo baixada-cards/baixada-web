@@ -51,6 +51,7 @@
       "fast-glob": "$fast-glob"
     },
     "source-map-js": "1.2.2",
+    "semver@>=7.0.0 <7.8.6": "7.8.6",
     "minimatch": "11.0.10",
     "@isaacs/nonrecursive-glob-match": "1.0.1",
     "cross-spawn": "7.1.2",
